@@ -1,0 +1,12 @@
+scenario_name: baseline_vs_cover_crop
+fields:
+  - FIELD-001
+  - FIELD-002
+n_years: 3
+practices:
+  baseline:
+    tillage: conventional
+    cover_crop: false
+  practice_change:
+    tillage: no-till
+    cover_crop: true
